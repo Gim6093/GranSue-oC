@@ -19,39 +19,45 @@
                 <label class="block text-gray-700 text-sm font-bold mb-2" for="username">
                     Código
                 </label>
-                <input type="text" name="codigo" autocomplete="off" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                <input type="text" name="codigo" autocomplete="off" class="shadow appearance-none border rounded w-full 
+                py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
             </div>
 
             <div class="mb-6">
                 <label class="block text-gray-700 text-sm font-bold mb-2" for="password">
                     Nombres
                 </label>
-                <input type="text" name="nombres" autocomplete="off" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">                
+                <input type="text" name="nombres" autocomplete="off" class="shadow appearance-none border 
+                rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">                
             </div>
 
             <div class="mb-6">
                 <label class="block text-gray-700 text-sm font-bold mb-2" for="password">
                     Primer Apellido
                 </label>
-                <input type="text" name="pri_ape" autocomplete="off" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">                
+                <input type="text" name="pri_ape" autocomplete="off" class="shadow appearance-none border rounded w-full py-2
+                 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">                
             </div>
 
             <div class="mb-6">
                 <label class="block text-gray-700 text-sm font-bold mb-2" for="password">
                     Segundo Apellido
                 </label>
-                <input type="text" name="seg_ape" autocomplete="off" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">                
+                <input type="text" name="seg_ape" autocomplete="off" class="shadow appearance-none border rounded w-full
+                 py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">                
             </div>
 
             <div class="mb-6">
                 <label class="block text-gray-700 text-sm font-bold mb-2" for="password">
                     DNI
                 </label>
-                <input type="text" name="dni" autocomplete="off" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">                
+                <input type="text" name="dni" autocomplete="off" class="shadow appearance-none border rounded w-full py-2 
+                px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">                
             </div>
 
             <div class="flex items-center justify-between">
-                <button type="submit" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline">
+                <button type="submit" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none 
+                focus:shadow-outline">
                     Guardar
                 </button>
             </div>
